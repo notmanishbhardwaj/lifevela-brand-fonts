@@ -1,0 +1,11 @@
+name: lifevela_brand_fonts
+description: Bundled, governed LifeVela brand fonts for offline Flutter builds.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: '>=3.10.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
