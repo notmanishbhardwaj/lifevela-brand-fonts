@@ -9,3 +9,35 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+
+flutter:
+  assets:
+    - lib/licenses/OFL-DMSans.txt
+    - lib/licenses/OFL-Fraunces.txt
+  fonts:
+    - family: DMSans
+      fonts:
+        - asset: lib/fonts/DMSans-Regular.ttf
+          weight: 400
+        - asset: lib/fonts/DMSans-Medium.ttf
+          weight: 500
+        - asset: lib/fonts/DMSans-SemiBold.ttf
+          weight: 600
+        - asset: lib/fonts/DMSans-Bold.ttf
+          weight: 700
+        - asset: lib/fonts/DMSans-Italic.ttf
+          weight: 400
+          style: italic
+    - family: Fraunces
+      fonts:
+        - asset: lib/fonts/Fraunces-Regular.ttf
+          weight: 400
+        - asset: lib/fonts/Fraunces-Medium.ttf
+          weight: 500
+        - asset: lib/fonts/Fraunces-SemiBold.ttf
+          weight: 600
+        - asset: lib/fonts/Fraunces-Bold.ttf
+          weight: 700
+        - asset: lib/fonts/Fraunces-Italic.ttf
+          weight: 400
+          style: italic
